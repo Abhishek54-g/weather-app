@@ -1,0 +1,135 @@
+*{
+   box-sizing: border-box; 
+   padding: 0px; 
+   margin: 0px;
+   font-family: "popines", sans-serif;
+}
+
+html{
+    background: linear-gradient(180deg,rgba(204, 180, 0, 0.75), rgba(255, 80, 0, 0.75));
+    height: 100vh;
+    margin: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.main{
+    width: 300px;
+    height: 420px;
+    box-shadow: 0px 24px 58px 6px rgba(0,0,0,0.4);
+    flex: 1 1 200px;
+    background: linear-gradient(180deg, rgba(62, 180, 137, 1), rgba(152, 255, 152, 1));
+    padding: 20px;
+    color: white;
+    border-radius:30px;
+}
+
+.search{
+    width: 100%;
+    height: 40px;
+    border-radius: 50px;
+    padding: 24px;
+    background: rgba(252, 252, 252, 1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.search input{
+    width: 100%;
+    border: 0px;
+    outline: 0px;
+}
+
+.search button{
+    
+    border: 0px;
+    outline: 0px;
+    border-radius: 50%;
+    background: transparent;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.search button img{
+    width:24px;
+
+}
+
+.feelsbox{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    position: relative;
+    bottom: 30px;
+
+}
+
+.weather-card{
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    /* border: 2px solid black; */
+}
+
+.weather-card h1{
+    font-size: 32px;
+    text-align: center;
+    position: relative;
+    bottom: 28px;
+}
+
+
+.weather-card .temp-card{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.weather-card .temp-card img{
+    width:200px ;
+    height: 200px;
+    
+}
+
+.weather-card .temp-card h2{
+    font-size: 40px;
+    position: relative;
+    right: 40px;
+}
+
+.wind-humi{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    gap: 20px;
+
+}
+
+.wind-humi .col{
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+
+.wind-humi .col img{
+    width: 40%;
+    
+}
+.wind-humi .col p{
+    font-size: 9px;
+    text-align: left;
+    color: rgb(80, 80, 80);
+    font-weight: 700;
+}
+
+
+
+
+
+
+

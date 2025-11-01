@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Weather App</title>
+</head>
+
+<body>
+
+    <div class="main">
+
+        <div class="search">
+            <input type="text" id="city" placeholder="enter city name" spellcheck="false">
+            <button class="citybtn">
+                <img src="images/search.png" alt="">
+            </button>
+        </div>
+
+        <div class="weather-card">
+            <div class="temp-card">
+                <img src="images/day.svg" alt="">
+                <h2 class="temp">24°C</h2>
+            </div>
+            <h1 class="city">Gwalior</h1>
+
+            <div class="feelsbox">
+                <p style="margin-right:10px;">Feels Like</p> 
+                <p class="feels"></p>
+            </div>
+
+            <div class="wind-humi">
+                <!-- <div class="col">
+                    <img src="images/precipi.png" alt="">
+                    
+                    <div class="precp">
+                        <p class="precipi">%</p>
+                        <p>Chance</p>
+                    </div>
+                </div> -->
+                <div class="col">
+                    <img src="images/humidity.png" alt="">
+
+                    <div class="humi">
+                        <p class="humidity">%</p>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <img src="images/windSpeed.png" alt="">
+
+                    <div class="precp">
+                        <p class="windSp">10 km/ph</p>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</body>
+<script src="script.js"></script>
+
+</html>
